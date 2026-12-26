@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-25",
-  "last_success_at": "2026-12-25T19:40:18Z",
+  "last_post_date": "2026-12-26",
+  "last_success_at": "2026-12-26T17:58:18Z",
   "last_run": {
-    "at": "2026-12-25T19:40:18Z",
+    "at": "2026-12-26T17:58:18Z",
     "status": "success",
-    "summary": "Published news post to discord: SnowBrains Forecast: Pacific Northwest Weekend Storm Favors Sunday Pow"
+    "summary": "Published news post to discord: North Korean Leader Kim Jong Un Opens New Mount Pukphothae Ski Resort "
   },
   "pending": null,
   "consecutive_failures": 0,
