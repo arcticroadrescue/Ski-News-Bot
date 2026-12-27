@@ -1256,5 +1256,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-27T20:29:57Z",
+    "finished": "2026-12-27T20:30:06Z",
+    "status": "success",
+    "summary": "Published news post to discord: Where’s the Snow? North America’s 7-Day Powder Finder Forecast",
+    "lines": [
+      {
+        "t": "2026-12-27T20:30:01Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-27T20:30:01Z",
+        "level": "INFO",
+        "msg": "Fetched 201 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-27T20:30:01Z",
+        "level": "INFO",
+        "msg": "20 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-27T20:30:02Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': Where’s the Snow? North America’s 7-Day Powder Finder Forecast"
+      },
+      {
+        "t": "2026-12-27T20:30:03Z",
+        "level": "INFO",
+        "msg": "No licensed photo found - using typographic layout"
+      },
+      {
+        "t": "2026-12-27T20:30:06Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
