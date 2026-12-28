@@ -1294,5 +1294,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-28T18:49:24Z",
+    "finished": "2026-12-28T18:49:30Z",
+    "status": "success",
+    "summary": "Published news post to discord: SnowBrains Forecast: Up to 63 cm for Japan as Hakuba Leads Tuesday’s P",
+    "lines": [
+      {
+        "t": "2026-12-28T18:49:28Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-28T18:49:28Z",
+        "level": "INFO",
+        "msg": "Fetched 201 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-28T18:49:28Z",
+        "level": "INFO",
+        "msg": "23 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-28T18:49:28Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': SnowBrains Forecast: Up to 63 cm for Japan as Hakuba Leads Tuesday’s Powder Chas"
+      },
+      {
+        "t": "2026-12-28T18:49:29Z",
+        "level": "INFO",
+        "msg": "No licensed photo found - using typographic layout"
+      },
+      {
+        "t": "2026-12-28T18:49:30Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]

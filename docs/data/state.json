@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-27",
-  "last_success_at": "2026-12-27T20:30:06Z",
+  "last_post_date": "2026-12-28",
+  "last_success_at": "2026-12-28T18:49:30Z",
   "last_run": {
-    "at": "2026-12-27T20:30:06Z",
+    "at": "2026-12-28T18:49:30Z",
     "status": "success",
-    "summary": "Published news post to discord: Where’s the Snow? North America’s 7-Day Powder Finder Forecast"
+    "summary": "Published news post to discord: SnowBrains Forecast: Up to 63 cm for Japan as Hakuba Leads Tuesday’s P"
   },
   "pending": null,
   "consecutive_failures": 0,
