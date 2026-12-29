@@ -1332,5 +1332,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-29T18:41:09Z",
+    "finished": "2026-12-29T18:41:18Z",
+    "status": "success",
+    "summary": "Published news post to discord: SnowBrains Forecast: Pacific Northwest Gets Up to 19 Inches by Friday,",
+    "lines": [
+      {
+        "t": "2026-12-29T18:41:12Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-29T18:41:12Z",
+        "level": "INFO",
+        "msg": "Fetched 199 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-29T18:41:13Z",
+        "level": "INFO",
+        "msg": "36 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-29T18:41:14Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': SnowBrains Forecast: Pacific Northwest Gets Up to 19 Inches by Friday, With Wedn"
+      },
+      {
+        "t": "2026-12-29T18:41:15Z",
+        "level": "INFO",
+        "msg": "Photo: File:The Alps (MODIS 2016-04-01).jpg (Public domain)"
+      },
+      {
+        "t": "2026-12-29T18:41:18Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]

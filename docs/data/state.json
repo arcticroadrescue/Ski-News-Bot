@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-28",
-  "last_success_at": "2026-12-28T18:49:30Z",
+  "last_post_date": "2026-12-29",
+  "last_success_at": "2026-12-29T18:41:18Z",
   "last_run": {
-    "at": "2026-12-28T18:49:30Z",
+    "at": "2026-12-29T18:41:18Z",
     "status": "success",
-    "summary": "Published news post to discord: SnowBrains Forecast: Up to 63 cm for Japan as Hakuba Leads Tuesday’s P"
+    "summary": "Published news post to discord: SnowBrains Forecast: Pacific Northwest Gets Up to 19 Inches by Friday,"
   },
   "pending": null,
   "consecutive_failures": 0,
