@@ -1456,5 +1456,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2027-01-01T22:38:00Z",
+    "finished": "2027-01-01T22:38:07Z",
+    "status": "success",
+    "summary": "Published news post to discord: Swiss Ski Resort Glacier 3000 Closes for 3 Days Due to Strong Winds",
+    "lines": [
+      {
+        "t": "2027-01-01T22:38:03Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2027-01-01T22:38:03Z",
+        "level": "INFO",
+        "msg": "Fetched 204 items from 12 feeds"
+      },
+      {
+        "t": "2027-01-01T22:38:04Z",
+        "level": "INFO",
+        "msg": "43 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2027-01-01T22:38:05Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': Swiss Ski Resort Glacier 3000 Closes for 3 Days Due to Strong Winds"
+      },
+      {
+        "t": "2027-01-01T22:38:06Z",
+        "level": "INFO",
+        "msg": "Photo: File:Skiing Station In Summer (217370419).jpeg (CC BY 3.0)"
+      },
+      {
+        "t": "2027-01-01T22:38:07Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]

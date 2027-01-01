@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-31",
-  "last_success_at": "2026-12-31T18:33:15Z",
+  "last_post_date": "2027-01-01",
+  "last_success_at": "2027-01-01T22:38:07Z",
   "last_run": {
-    "at": "2026-12-31T18:33:15Z",
+    "at": "2027-01-01T22:38:07Z",
     "status": "success",
-    "summary": "Published news post to discord: Multiple Tahoe ski resorts close due to heavy snow and avalanche warni"
+    "summary": "Published news post to discord: Swiss Ski Resort Glacier 3000 Closes for 3 Days Due to Strong Winds"
   },
   "pending": null,
   "consecutive_failures": 0,
